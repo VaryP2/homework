@@ -7,7 +7,6 @@ from . import demo_pb2, demo_pb2_grpc
 
 
 class DemoService(demo_pb2_grpc.DemoServiceServicer):
-    """Синхронный gRPC-сервер с unary и server-streaming RPC."""
 
     @staticmethod
     def _sleep(delay_ms: int) -> None:
